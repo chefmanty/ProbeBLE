@@ -1,0 +1,6 @@
+# Large data captures (not source)
+logs/
+
+# Python
+__pycache__/
+*.pyc

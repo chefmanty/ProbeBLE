@@ -1,0 +1,7 @@
+{
+  "minSlope": 970000,
+  "maxSlope": 1040000,
+  "minOffset": -50000,
+  "maxOffset": 50000,
+  "hwVersion": 21
+}
